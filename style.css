@@ -13,7 +13,6 @@ body {
 
 .containerPage {
   width: 600px;
-  /* height: 1320px; */
   margin: 20px;
   display: flex;
   flex-direction: column;
@@ -277,10 +276,6 @@ button:active {
   border-color: #0046ff;
   outline: 0.5px solid #0046ff;
 }
-/* .subDate input[type="date"]:valid {
-  color: black;
-  font-style: normal;
-} */
 
 .showJob {
   display: flex;
