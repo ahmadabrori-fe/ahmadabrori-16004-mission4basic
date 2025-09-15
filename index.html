@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myToDoList</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="containerPage">
+      <header>
+        <!-- profile -->
+        <div class="profile">
+          <img src="./image/avatar-1.png" alt="icon-profile" />
+          <div>
+            <p class="name">ahmad abrori</p>
+            <p class="position">fullstack engineer</p>
+          </div>
+        </div>
+        <!-- date -->
+        <div class="dateAndTime">
+          <div id="date"></div>
+          <div id="time"></div>
+        </div>
+      </header>
+
+      <main>
+        <!-- form input job -->
+        <form class="formInputJob" id="formInputJob">
+          <h3 id="titleForm">
+            Yuk, mulai bikin daftar pekerjaanmu sekarang! biar ga lupa 😉
+          </h3>
+          <div class="job">
+            <label for="inputJob">
+              Nama Pekerjaan <span class="star">*</span></label
+            >
+            <input
+              type="text"
+              id="inputJob"
+              class="input-job"
+              name="job"
+              placeholder="masukkan pekerjaan saat ini"
+              required
+            />
+          </div>
+          <div class="priorityAndDateJob">
+            <div class="priority">
+              <label for="inputPriority">
+                Prioritas Pekerjaan <span class="star">*</span></label
+              >
+              <select name="priority" id="inputPriority" class="level" required>
+                <option value="" disabled selected>
+                  Pilih level pekerjaan
+                </option>
+                <option value="high">high</option>
+                <option value="medium">medium</option>
+                <option value="low">low</option>
+              </select>
+            </div>
+            <div class="dateJob">
+              <label for="dateJob">tanggal <span class="star">*</span></label>
+              <input
+                type="date"
+                name="dateJob"
+                id="dateJob"
+                class="inputDateJob"
+                required
+              />
+            </div>
+          </div>
+          <div class="descJob">
+            <label for="descJob"
+              >Deskripsi Pekerjaan <span>(opsional)</span></label
+            >
+            <textarea
+              name="descJob"
+              id="descJob"
+              class="inputTextarea"
+              placeholder="masukkan deskripsi pekerjaan..."
+            ></textarea>
+          </div>
+          <button type="submit" class="saveJob" id="saveJob">Simpan</button>
+        </form>
+
+        <!-- appearance job active and done base on date -->
+        <div class="containerBaseOnDate">
+          <div class="subBaseOnDate">
+            <h3>📅 Pilih Tanggal</h3>
+            <div>
+              <button id="btnBack" class="btnFilterDate">Kembali</button>
+              <button id="btnFilterDate" class="btnFilterDate">
+                Tampilkan
+              </button>
+            </div>
+          </div>
+          <div class="subDate">
+            <label for="baseOnDate">Mau pilih tanggal berapa?</label>
+            <input type="date" id="baseOnDate" />
+          </div>
+        </div>
+
+        <!-- daftar job -->
+        <div class="daftarJob">
+          <div class="titleDaftarJob">
+            <h3>🎯 Target yang Mau Dicapai</h3>
+            <button type="button" class="deleteAllJob" id="deleteDaftarJob">
+              Hapus
+            </button>
+          </div>
+          <div class="showJob"></div>
+        </div>
+
+        <!-- daftar done job -->
+        <div class="daftarDoneJob">
+          <div class="titleDaftarJob">
+            <h3>✅ Checklist Done!</h3>
+            <button type="button" class="deleteAllJob" id="deleteAllDoneJob">
+              Hapus
+            </button>
+          </div>
+          <div class="showJob"></div>
+        </div>
+      </main>
+
+      <footer>
+        <footer class="footer">
+          <p>© 2025 Ahmad Abrori | All Rights Reserved | Mission 4</p>
+        </footer>
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

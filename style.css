@@ -1,0 +1,369 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.containerPage {
+  width: 600px;
+  /* height: 1320px; */
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #b9cbff;
+  border-radius: 20px;
+}
+
+/* header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 600px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #0046ff;
+  font-size: 12px;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.profile {
+  display: flex;
+  margin-left: 10px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  margin-right: 10px;
+}
+
+.profile .name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.profile .position {
+  font-style: italic;
+}
+
+.dateAndTime {
+  margin-right: 10px;
+}
+
+/* main */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 570px;
+  gap: 20px;
+}
+
+.formInputJob {
+  position: absolute;
+  margin-top: -20px;
+  width: 570px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #9cafaa;
+  box-shadow: 4px 8px 12px rgba(62, 67, 74, 0.15);
+  gap: 20px;
+  font-size: 14px;
+}
+
+main .formInputJob h3 {
+  color: black;
+  text-align: center;
+  font-size: 17px;
+}
+
+h3 {
+  letter-spacing: 0.2px;
+}
+
+main .job,
+.priority {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+main label .star {
+  color: red;
+}
+
+main input {
+  height: 40px;
+  padding: 12px;
+  border-radius: 7px;
+  border: 0.5px solid #9cafaa;
+  outline: none;
+}
+
+main form .input-job:focus,
+.level:focus,
+.inputDateJob:focus,
+.inputTextarea:focus {
+  border-color: #0046ff;
+  outline: 0.5px solid #0046ff;
+}
+
+::-webkit-input-placeholder {
+  color: #9cafaa;
+  font-style: italic;
+}
+
+main .priority select {
+  height: 40px;
+  padding: 5px 12px;
+  border-radius: 7px;
+  border: 0.5px solid #9cafaa;
+  outline: none;
+  appearance: none;
+  background-image: url(../image/ikon-panah.png);
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px;
+}
+
+select {
+  color: #9cafaa; /* warna default (placeholder) */
+  font-style: italic;
+}
+select option {
+  color: black; /* warna normal isi option */
+  font-style: normal;
+  border-radius: 10px;
+}
+/* Kalau user sudah pilih, ganti style */
+select:valid {
+  color: black;
+  font-style: normal;
+}
+
+.priorityAndDateJob {
+  display: flex;
+  gap: 10px;
+}
+
+.dateJob {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.priorityAndDateJob .priority,
+.dateJob {
+  flex: 1;
+}
+
+.descJob {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.descJob label span {
+  font-size: 10px;
+}
+
+input[type="date"] {
+  color: #9cafaa;
+  font-style: italic;
+}
+
+input[type="date"]:valid {
+  color: black;
+  font-style: normal;
+}
+
+.descJob textarea {
+  resize: none;
+  padding: 20px;
+  overflow: visible;
+  border-radius: 8px;
+  border: 0.5px solid #9cafaa;
+}
+
+main button {
+  height: 40px;
+  border: 0.5px solid #ffffff;
+  border-radius: 7px;
+  background-color: #0046ff;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: 0.2s;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button:active {
+  background: #9cafaa;
+  transform: scale(0.95);
+}
+
+.containerBaseOnDate {
+  margin-top: 480px;
+}
+
+.daftarJob,
+.daftarDoneJob,
+.containerBaseOnDate {
+  display: flex;
+  flex-direction: column;
+  width: 530px;
+  border: 1px solid #b9cbff;
+  border-radius: 7px;
+}
+
+.titleDaftarJob,
+.subBaseOnDate {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 10px 20px;
+  border-bottom: 1px solid #b9cbff;
+}
+
+.deleteAllJob,
+.btnFilterDate {
+  width: 80px;
+  height: 35px;
+  font-weight: 400;
+}
+
+.btnFilterDate {
+  width: 100px;
+}
+
+.subDate {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0px 20px;
+  gap: 10px;
+}
+
+.subDate label,
+.subDate input {
+  flex: 1;
+}
+
+.subDate input[type="date"] {
+  color: #9cafaa;
+  font-style: italic;
+}
+
+.subDate input[type="date"]:focus {
+  border-color: #0046ff;
+  outline: 0.5px solid #0046ff;
+}
+/* .subDate input[type="date"]:valid {
+  color: black;
+  font-style: normal;
+} */
+
+.showJob {
+  display: flex;
+  flex-direction: column;
+  width: 490px;
+  border-radius: 7px;
+  gap: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+  position: static;
+  margin: 20px;
+}
+
+.showJob::-webkit-scrollbar {
+  display: none;
+}
+
+.jobItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  height: 130px;
+  width: 100%;
+  background-color: #dce5ff;
+  border-radius: 7px;
+  color: black;
+  font-size: 12px;
+}
+
+.contentJobItem {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.titleItemJob {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 25px;
+}
+
+.titleItemJob label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.detailItemJob {
+  margin-left: 20px;
+}
+
+.buttonJobItem {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  height: 60px;
+  width: 60px;
+  gap: 5px;
+}
+
+.buttonJobItem button {
+  font-size: 12px;
+  font-weight: 350;
+}
+
+.nameJobItem {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 7px;
+  font-size: 12px;
+  color: #777;
+  border-top: 1px solid #ddd;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
